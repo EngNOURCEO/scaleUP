@@ -1,0 +1,2 @@
+- [x] Remove the dark mode toggle button from index.html
+- [x] Remove dark mode toggle functionality from script.js while keeping default dark mode
